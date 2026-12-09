@@ -1,20 +1,20 @@
 {
-  "name": "sbom2doc",
-  "package": "sbom2doc",
-  "version": "1.0.0",
-  "title": "مكتبة sbom2doc — مكتبة sbom2doc للغة APL للغة APL",
-  "description": "مكتبة sbom2doc للغة APL. كلمات عربية للغة APL تلف حزمة sbom2doc.",
-  "entry": "sbom2doc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sbom2doc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sbom2doc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sbom2doc"
+ "name": "sbom2doc",
+ "package": "sbom2doc",
+ "version": "1.0.0",
+ "title": "مكتبة sbom2doc للغة APL",
+ "description": "مكتبة sbom2doc للغة APL. كلمات عربية للغة APL تلف حزمة sbom2doc.",
+ "entry": "sbom2doc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sbom2doc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sbom2doc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sbom2doc"
 }
