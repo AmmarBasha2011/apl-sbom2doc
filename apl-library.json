@@ -3,7 +3,7 @@
  "package": "sbom2doc",
  "version": "1.0.0",
  "title": "مكتبة sbom2doc للغة APL",
- "description": "مكتبة sbom2doc للغة APL. كلمات عربية للغة APL تلف حزمة sbom2doc.",
+ "description": "توليد وثائق قوائم مكوّنات البرمجيات بأسماء عربية: PDF والتقارير.",
  "entry": "sbom2doc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
